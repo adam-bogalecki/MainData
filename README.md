@@ -1,5 +1,6 @@
 # MainData
-Desktop platform for investment portfolio management, stock research, valuation and trade review. Includes transaction tracking, historical and current portfolio analytics, stock analysis and valuation, and a trading journal.
+Desktop platform for investment portfolio management, stock research, valuation and trade review. 
+Includes transaction tracking, historical and current portfolio analytics, stock analysis and valuation, and a trading journal.
 
 
 DASHBOARD PAGE<img width="2558" height="1278" alt="dash" src="https://github.com/user-attachments/assets/647eccd8-d3e6-43a2-ad9e-c99b5ad60b66" />
